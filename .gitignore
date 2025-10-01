@@ -1,0 +1,23 @@
+# Java / Spring Boot 
+target/ 
+*.class 
+*.jar 
+*.war 
+*.ear 
+ 
+# IDEs 
+.idea/ 
+*.iml 
+*.ipr 
+*.iws 
+.vscode/ 
+*.classpath 
+*.project 
+*.settings/ 
+ 
+# OS files 
+.DS_Store 
+Thumbs.db 
+ 
+# Logs 
+*.log 
